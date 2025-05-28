@@ -38,3 +38,5 @@ documents = loader.load_data()
 index = GPTVectorDBIndex.from_documents(documents)
 index.query('When are some other artists i might like based on what i listen to ?')
 ```
+
+# Commit 1 - 2025-10-02 04:29:09.901155
