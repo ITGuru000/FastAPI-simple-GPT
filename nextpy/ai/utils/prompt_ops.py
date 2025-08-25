@@ -47,3 +47,5 @@ def calculate_perplexity(prompt: str):
 
     perplexity = math.exp(sum(nlls) / len(nlls))
     return perplexity
+
+# Commit 3 - 2025-10-02 04:29:25.583928
